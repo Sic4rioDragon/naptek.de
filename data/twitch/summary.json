@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "naptek_derived_summary",
-    "updated_at": "2026-11-29T13:09:09.036Z"
+    "updated_at": "2026-11-29T21:18:15.408Z"
   },
   "broadcaster_id": "90694891",
   "broadcaster_login": "nap_tek",
@@ -13,7 +13,7 @@
   "follower_net_change_30d": 3,
   "followers_gained_1d": 0,
   "followers_gained_7d": 0,
-  "followers_gained_30d": 25,
+  "followers_gained_30d": 12,
   "next_follower_milestone": 600,
   "followers_to_milestone": 8,
   "tracked_streams": 26,
@@ -22,7 +22,7 @@
   "available_vods": 14,
   "available_vod_seconds": 246670,
   "discovered_videos": 52,
-  "discovered_clips": 71,
+  "discovered_clips": 72,
   "top_games": [
     {
       "game_id": "500188",

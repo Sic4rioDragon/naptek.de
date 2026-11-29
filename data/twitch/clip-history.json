@@ -2,10 +2,29 @@
   "_meta": {
     "schema_version": 2,
     "source": "retained_twitch_clip_metadata",
-    "updated_at": "2026-11-28T09:55:12.257Z"
+    "updated_at": "2026-11-29T21:18:15.409Z"
   },
   "broadcaster_id": "90694891",
   "clips": [
+    {
+      "id": "OddWiseOpossumGrammarKing-Mx-fgTuGVYXb7HEx",
+      "url": "https://www.twitch.tv/nap_tek/clip/OddWiseOpossumGrammarKing-Mx-fgTuGVYXb7HEx",
+      "embed_url": "https://clips.twitch.tv/embed?clip=OddWiseOpossumGrammarKing-Mx-fgTuGVYXb7HEx",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "223345689",
+      "creator_name": "KingJulien_XV",
+      "video_id": "",
+      "game_id": "1075230573",
+      "game_name": "Dub Together",
+      "language": "de",
+      "title": "Ja?",
+      "view_count": 7,
+      "created_at": "2026-09-07T14:56:46Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4c53e743-799c-4f56-9eae-11c3524bbcde/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 10,
+      "vod_offset": null
+    },
     {
       "id": "YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
       "url": "https://www.twitch.tv/nap_tek/clip/YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
