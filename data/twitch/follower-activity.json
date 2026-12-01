@@ -2,11 +2,11 @@
   "_meta": {
     "schema_version": 2,
     "source": "derived_from_authorized_follower_list",
-    "updated_at": "2026-11-29T21:18:15.406Z"
+    "updated_at": "2026-12-01T22:20:27.791Z"
   },
   "gained_1d": 0,
   "gained_7d": 0,
-  "gained_30d": 12,
+  "gained_30d": 10,
   "days": [
     {
       "date": "2026-09-03",
