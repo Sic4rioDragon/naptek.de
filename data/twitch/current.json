@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "twitch_api",
-    "updated_at": "2026-11-28T01:47:37.263Z"
+    "updated_at": "2026-12-03T19:05:09.008Z"
   },
   "broadcaster": {
     "id": "90694891",
@@ -37,7 +37,7 @@
   },
   "live": false,
   "stream": null,
-  "followers_total": 592,
+  "followers_total": 591,
   "stale": {
     "stream": false,
     "channel": false,
