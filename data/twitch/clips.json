@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "twitch_api",
-    "updated_at": "2026-12-05T01:36:47.483Z"
+    "updated_at": "2026-12-05T09:48:19.026Z"
   },
   "broadcaster_id": "90694891",
   "window_days": 90,
@@ -82,25 +82,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4c53e743-799c-4f56-9eae-11c3524bbcde/landscape/thumb/thumb-0000000000-480x272.jpg",
       "duration": 10,
       "vod_offset": null
-    },
-    {
-      "id": "YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
-      "url": "https://www.twitch.tv/nap_tek/clip/YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
-      "embed_url": "https://clips.twitch.tv/embed?clip=YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
-      "broadcaster_id": "90694891",
-      "broadcaster_name": "nap_Tek",
-      "creator_id": "133717944",
-      "creator_name": "holyowli",
-      "video_id": "",
-      "game_id": "1910993272",
-      "game_name": "Bodycam",
-      "language": "de",
-      "title": "das jetzt",
-      "view_count": 5,
-      "created_at": "2026-09-06T09:12:43Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9fcc76d3-2aef-451b-ac49-dce94dba87c4/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "duration": 20.5,
-      "vod_offset": null
     }
   ],
   "top": [
@@ -121,25 +102,6 @@
       "created_at": "2026-09-07T14:56:46Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4c53e743-799c-4f56-9eae-11c3524bbcde/landscape/thumb/thumb-0000000000-480x272.jpg",
       "duration": 10,
-      "vod_offset": null
-    },
-    {
-      "id": "YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
-      "url": "https://www.twitch.tv/nap_tek/clip/YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
-      "embed_url": "https://clips.twitch.tv/embed?clip=YummyMoldyAsparagusPrimeMe-zvwTdJ0lXOTR5BfI",
-      "broadcaster_id": "90694891",
-      "broadcaster_name": "nap_Tek",
-      "creator_id": "133717944",
-      "creator_name": "holyowli",
-      "video_id": "",
-      "game_id": "1910993272",
-      "game_name": "Bodycam",
-      "language": "de",
-      "title": "das jetzt",
-      "view_count": 5,
-      "created_at": "2026-09-06T09:12:43Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9fcc76d3-2aef-451b-ac49-dce94dba87c4/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "duration": 20.5,
       "vod_offset": null
     },
     {
