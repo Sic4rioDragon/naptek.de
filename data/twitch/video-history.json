@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "retained_twitch_video_metadata",
-    "updated_at": "2026-12-09T02:10:49.011Z"
+    "updated_at": "2026-12-09T14:55:17.182Z"
   },
   "broadcaster_id": "90694891",
   "videos": [
@@ -169,7 +169,7 @@
       "published_at": "2026-10-21T12:00:30Z",
       "url": "https://www.twitch.tv/videos/2906703002",
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/8648a6f554d12b23f24d_nap_tek_319086927462_1792584025//thumb/thumb0-%{width}x%{height}.jpg",
-      "view_count": 296,
+      "view_count": 297,
       "language": "de",
       "type": "archive",
       "duration": "5h19m10s"
@@ -211,7 +211,7 @@
       "published_at": "2026-10-14T14:38:36Z",
       "url": "https://www.twitch.tv/videos/2900562543",
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/2cec8148a43f8b6fda76_nap_tek_318999310822_1791988711//thumb/thumb0-%{width}x%{height}.jpg",
-      "view_count": 255,
+      "view_count": 256,
       "language": "de",
       "type": "archive",
       "duration": "6h5m40s"
@@ -253,7 +253,7 @@
       "published_at": "2026-10-11T07:50:29Z",
       "url": "https://www.twitch.tv/videos/2897736826",
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/125c4a751201df316db3_nap_tek_318959845478_1791705024//thumb/thumb0-%{width}x%{height}.jpg",
-      "view_count": 229,
+      "view_count": 230,
       "language": "de",
       "type": "archive",
       "duration": "4h3m20s"
