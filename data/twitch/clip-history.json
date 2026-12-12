@@ -2,10 +2,29 @@
   "_meta": {
     "schema_version": 2,
     "source": "retained_twitch_clip_metadata",
-    "updated_at": "2026-12-08T16:44:44.646Z"
+    "updated_at": "2026-12-12T04:13:16.340Z"
   },
   "broadcaster_id": "90694891",
   "clips": [
+    {
+      "id": "SpikyFamousTubersTheTarFu-TEDzEFsDg6Ke0z59",
+      "url": "https://www.twitch.tv/nap_tek/clip/SpikyFamousTubersTheTarFu-TEDzEFsDg6Ke0z59",
+      "embed_url": "https://clips.twitch.tv/embed?clip=SpikyFamousTubersTheTarFu-TEDzEFsDg6Ke0z59",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "88540629",
+      "creator_name": "COOKIE_FR3AK",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Mike ist kein Mensch",
+      "view_count": 4,
+      "created_at": "2026-09-19T20:59:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4f547c5b-8f1f-444c-b8e0-a777ceaa642f/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 23.3,
+      "vod_offset": null
+    },
     {
       "id": "ResourcefulSpotlessLyrebirdRitzMitz-1HJ556oai18P-NI-",
       "url": "https://www.twitch.tv/nap_tek/clip/ResourcefulSpotlessLyrebirdRitzMitz-1HJ556oai18P-NI-",
