@@ -2,11 +2,49 @@
   "_meta": {
     "schema_version": 2,
     "source": "twitch_api",
-    "updated_at": "2026-12-15T11:28:11.962Z"
+    "updated_at": "2026-12-16T05:11:15.427Z"
   },
   "broadcaster_id": "90694891",
   "window_days": 90,
   "recent": [
+    {
+      "id": "BlitheWanderingOcelotAMPEnergy-JSkiA0AN3syG4k2d",
+      "url": "https://www.twitch.tv/nap_tek/clip/BlitheWanderingOcelotAMPEnergy-JSkiA0AN3syG4k2d",
+      "embed_url": "https://clips.twitch.tv/embed?clip=BlitheWanderingOcelotAMPEnergy-JSkiA0AN3syG4k2d",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "45890969",
+      "creator_name": "fakeboy7",
+      "video_id": "",
+      "game_id": "498000",
+      "game_name": "House Flipper",
+      "language": "de",
+      "title": "ich kann nich mehr",
+      "view_count": 5,
+      "created_at": "2026-09-23T11:26:03Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3f1bca58-c8b5-478f-9c24-ff6d47068a6b/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 14.8,
+      "vod_offset": null
+    },
+    {
+      "id": "DifferentRoughFloofDancingBanana-Qgww8BIZ3lJ_bIDp",
+      "url": "https://www.twitch.tv/nap_tek/clip/DifferentRoughFloofDancingBanana-Qgww8BIZ3lJ_bIDp",
+      "embed_url": "https://clips.twitch.tv/embed?clip=DifferentRoughFloofDancingBanana-Qgww8BIZ3lJ_bIDp",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "45890969",
+      "creator_name": "fakeboy7",
+      "video_id": "",
+      "game_id": "498000",
+      "game_name": "House Flipper",
+      "language": "de",
+      "title": "bruh",
+      "view_count": 9,
+      "created_at": "2026-09-23T11:20:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c1068e5e-1c31-4443-976f-ed40a554a693/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 5.3,
+      "vod_offset": null
+    },
     {
       "id": "PeppyTemperedLasagnaSeemsGood-uihcv1pb8u-Hc8u0",
       "url": "https://www.twitch.tv/nap_tek/clip/PeppyTemperedLasagnaSeemsGood-uihcv1pb8u-Hc8u0",
@@ -200,6 +238,25 @@
   ],
   "top": [
     {
+      "id": "DifferentRoughFloofDancingBanana-Qgww8BIZ3lJ_bIDp",
+      "url": "https://www.twitch.tv/nap_tek/clip/DifferentRoughFloofDancingBanana-Qgww8BIZ3lJ_bIDp",
+      "embed_url": "https://clips.twitch.tv/embed?clip=DifferentRoughFloofDancingBanana-Qgww8BIZ3lJ_bIDp",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "45890969",
+      "creator_name": "fakeboy7",
+      "video_id": "",
+      "game_id": "498000",
+      "game_name": "House Flipper",
+      "language": "de",
+      "title": "bruh",
+      "view_count": 9,
+      "created_at": "2026-09-23T11:20:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c1068e5e-1c31-4443-976f-ed40a554a693/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 5.3,
+      "vod_offset": null
+    },
+    {
       "id": "GentleRoundPrariedogTF2John-iluEnFL8w-IKPejE",
       "url": "https://www.twitch.tv/nap_tek/clip/GentleRoundPrariedogTF2John-iluEnFL8w-IKPejE",
       "embed_url": "https://clips.twitch.tv/embed?clip=GentleRoundPrariedogTF2John-iluEnFL8w-IKPejE",
@@ -235,6 +292,25 @@
       "created_at": "2026-09-21T09:28:18Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4aeca272-f109-42d5-be84-671d564f84bc/landscape/thumb/thumb-0000000000-480x272.jpg",
       "duration": 21.3,
+      "vod_offset": null
+    },
+    {
+      "id": "BlitheWanderingOcelotAMPEnergy-JSkiA0AN3syG4k2d",
+      "url": "https://www.twitch.tv/nap_tek/clip/BlitheWanderingOcelotAMPEnergy-JSkiA0AN3syG4k2d",
+      "embed_url": "https://clips.twitch.tv/embed?clip=BlitheWanderingOcelotAMPEnergy-JSkiA0AN3syG4k2d",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "45890969",
+      "creator_name": "fakeboy7",
+      "video_id": "",
+      "game_id": "498000",
+      "game_name": "House Flipper",
+      "language": "de",
+      "title": "ich kann nich mehr",
+      "view_count": 5,
+      "created_at": "2026-09-23T11:26:03Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3f1bca58-c8b5-478f-9c24-ff6d47068a6b/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 14.8,
       "vod_offset": null
     },
     {
