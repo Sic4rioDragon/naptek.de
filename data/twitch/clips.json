@@ -2,10 +2,88 @@
   "_meta": {
     "schema_version": 2,
     "source": "twitch_api",
-    "updated_at": "2026-12-22T17:52:25.912Z"
+    "updated_at": "2026-12-29T22:51:46.510Z"
   },
   "broadcaster_id": "90694891",
   "window_days": 90,
-  "recent": [],
-  "top": []
+  "recent": [
+    {
+      "id": "ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
+      "url": "https://www.twitch.tv/nap_tek/clip/ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
+      "embed_url": "https://clips.twitch.tv/embed?clip=ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "1153799880",
+      "creator_name": "jt0784",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "omg cheats ???",
+      "view_count": 8,
+      "created_at": "2026-10-07T18:56:08Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d3ada555-f282-4e02-b5da-0d5d15081d68/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "vod_offset": null
+    },
+    {
+      "id": "TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
+      "url": "https://www.twitch.tv/nap_tek/clip/TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
+      "embed_url": "https://clips.twitch.tv/embed?clip=TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "180939959",
+      "creator_name": "legionaer98",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Einfach ne Stirn bis in den Nacken xD",
+      "view_count": 3,
+      "created_at": "2026-10-07T18:45:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fabd7eda-6f97-4c5e-9913-df7a1724e366/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "vod_offset": null
+    }
+  ],
+  "top": [
+    {
+      "id": "ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
+      "url": "https://www.twitch.tv/nap_tek/clip/ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
+      "embed_url": "https://clips.twitch.tv/embed?clip=ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "1153799880",
+      "creator_name": "jt0784",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "omg cheats ???",
+      "view_count": 8,
+      "created_at": "2026-10-07T18:56:08Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d3ada555-f282-4e02-b5da-0d5d15081d68/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "vod_offset": null
+    },
+    {
+      "id": "TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
+      "url": "https://www.twitch.tv/nap_tek/clip/TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
+      "embed_url": "https://clips.twitch.tv/embed?clip=TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "180939959",
+      "creator_name": "legionaer98",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Einfach ne Stirn bis in den Nacken xD",
+      "view_count": 3,
+      "created_at": "2026-10-07T18:45:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fabd7eda-6f97-4c5e-9913-df7a1724e366/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "vod_offset": null
+    }
+  ]
 }

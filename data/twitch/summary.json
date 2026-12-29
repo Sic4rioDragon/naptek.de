@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "naptek_derived_summary",
-    "updated_at": "2026-12-29T02:05:48.680Z"
+    "updated_at": "2026-12-29T22:51:46.511Z"
   },
   "broadcaster_id": "90694891",
   "broadcaster_login": "nap_tek",
@@ -22,7 +22,7 @@
   "available_vods": 0,
   "available_vod_seconds": 0,
   "discovered_videos": 52,
-  "discovered_clips": 91,
+  "discovered_clips": 93,
   "top_games": [
     {
       "game_id": "500188",
