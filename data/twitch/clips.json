@@ -2,11 +2,30 @@
   "_meta": {
     "schema_version": 2,
     "source": "twitch_api",
-    "updated_at": "2026-12-29T22:51:46.510Z"
+    "updated_at": "2026-12-30T18:28:01.609Z"
   },
   "broadcaster_id": "90694891",
   "window_days": 90,
   "recent": [
+    {
+      "id": "CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
+      "url": "https://www.twitch.tv/nap_tek/clip/CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
+      "embed_url": "https://clips.twitch.tv/embed?clip=CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "139321026",
+      "creator_name": "xGreenUnicornx",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Swing den Schläger!",
+      "view_count": 6,
+      "created_at": "2026-10-08T18:10:55Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a7894289-71de-4d0b-aa6c-8ed7456e5a5c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 41.9,
+      "vod_offset": null
+    },
     {
       "id": "ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
       "url": "https://www.twitch.tv/nap_tek/clip/ConsiderateTrappedLionEleGiggle-rS42XdjzQ48_1OWr",
@@ -64,6 +83,25 @@
       "created_at": "2026-10-07T18:56:08Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d3ada555-f282-4e02-b5da-0d5d15081d68/landscape/thumb/thumb-0000000000-480x272.jpg",
       "duration": 30,
+      "vod_offset": null
+    },
+    {
+      "id": "CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
+      "url": "https://www.twitch.tv/nap_tek/clip/CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
+      "embed_url": "https://clips.twitch.tv/embed?clip=CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "139321026",
+      "creator_name": "xGreenUnicornx",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Swing den Schläger!",
+      "view_count": 6,
+      "created_at": "2026-10-08T18:10:55Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a7894289-71de-4d0b-aa6c-8ed7456e5a5c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 41.9,
       "vod_offset": null
     },
     {
