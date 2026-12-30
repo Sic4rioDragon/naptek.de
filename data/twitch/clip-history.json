@@ -2,10 +2,29 @@
   "_meta": {
     "schema_version": 2,
     "source": "retained_twitch_clip_metadata",
-    "updated_at": "2026-12-30T18:28:01.610Z"
+    "updated_at": "2026-12-30T23:56:08.884Z"
   },
   "broadcaster_id": "90694891",
   "clips": [
+    {
+      "id": "BumblingGoodDiamondDancingBaby-dk4jf5BYqG4U147R",
+      "url": "https://www.twitch.tv/nap_tek/clip/BumblingGoodDiamondDancingBaby-dk4jf5BYqG4U147R",
+      "embed_url": "https://clips.twitch.tv/embed?clip=BumblingGoodDiamondDancingBaby-dk4jf5BYqG4U147R",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "139321026",
+      "creator_name": "xGreenUnicornx",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "This girl is on fire!",
+      "view_count": 4,
+      "created_at": "2026-10-08T19:02:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0330f774-ea15-4aba-a051-1cebbe279615/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 25.7,
+      "vod_offset": null
+    },
     {
       "id": "CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
       "url": "https://www.twitch.tv/nap_tek/clip/CarelessShyCormorantYouDontSay-MmIM6y1xxZy1d4jt",
