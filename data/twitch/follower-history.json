@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "derived_daily_totals",
-    "updated_at": "2026-12-30T18:28:01.609Z"
+    "updated_at": "2026-12-31T05:43:46.143Z"
   },
   "days": [
     {
@@ -415,6 +415,10 @@
     },
     {
       "date": "2026-12-30",
+      "total": 590
+    },
+    {
+      "date": "2026-12-31",
       "total": 590
     }
   ]

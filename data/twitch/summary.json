@@ -2,13 +2,13 @@
   "_meta": {
     "schema_version": 2,
     "source": "naptek_derived_summary",
-    "updated_at": "2026-12-30T23:56:08.885Z"
+    "updated_at": "2026-12-31T05:43:46.145Z"
   },
   "broadcaster_id": "90694891",
   "broadcaster_login": "nap_tek",
   "live": false,
   "followers_total": 590,
-  "follower_net_change_1d": 1,
+  "follower_net_change_1d": 0,
   "follower_net_change_7d": 0,
   "follower_net_change_30d": -2,
   "followers_gained_1d": 1,
