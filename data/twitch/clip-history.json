@@ -2,10 +2,29 @@
   "_meta": {
     "schema_version": 2,
     "source": "retained_twitch_clip_metadata",
-    "updated_at": "2026-12-31T20:42:42.047Z"
+    "updated_at": "2027-01-01T17:12:15.591Z"
   },
   "broadcaster_id": "90694891",
   "clips": [
+    {
+      "id": "AbnegatePunchyWrenchGivePLZ-w0SBF7meIEEKsgDB",
+      "url": "https://www.twitch.tv/nap_tek/clip/AbnegatePunchyWrenchGivePLZ-w0SBF7meIEEKsgDB",
+      "embed_url": "https://clips.twitch.tv/embed?clip=AbnegatePunchyWrenchGivePLZ-w0SBF7meIEEKsgDB",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "75427499",
+      "creator_name": "Wuscheltierchen",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Was passiert hier?",
+      "view_count": 8,
+      "created_at": "2026-10-10T17:06:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c09b622e-c907-405f-9fb6-fa4b1827e8e7/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 12.5,
+      "vod_offset": null
+    },
     {
       "id": "BlushingSarcasticSlothTheThing-c3lHrKvqFvEhiZRS",
       "url": "https://www.twitch.tv/nap_tek/clip/BlushingSarcasticSlothTheThing-c3lHrKvqFvEhiZRS",
