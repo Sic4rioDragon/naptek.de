@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": 2,
     "source": "twitch_api",
-    "updated_at": "2027-01-01T17:12:15.590Z"
+    "updated_at": "2027-01-01T22:47:03.744Z"
   },
   "broadcaster_id": "90694891",
   "window_days": 90,
@@ -447,25 +447,6 @@
       "vod_offset": null
     },
     {
-      "id": "FastSourBeanDBstyle-vwdF7HkZM3quWEK8",
-      "url": "https://www.twitch.tv/nap_tek/clip/FastSourBeanDBstyle-vwdF7HkZM3quWEK8",
-      "embed_url": "https://clips.twitch.tv/embed?clip=FastSourBeanDBstyle-vwdF7HkZM3quWEK8",
-      "broadcaster_id": "90694891",
-      "broadcaster_name": "nap_Tek",
-      "creator_id": "558271319",
-      "creator_name": "armyofrebels",
-      "video_id": "",
-      "game_id": "500188",
-      "game_name": "Hunt: Showdown 1896",
-      "language": "de",
-      "title": "Ein sehr männlicher Schrei und ein tiefes Ende XD #nachladenrettetleben",
-      "view_count": 3,
-      "created_at": "2026-10-09T14:30:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aa060800-c9d3-4aec-bc0d-733a5f4f15bc/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "duration": 30,
-      "vod_offset": null
-    },
-    {
       "id": "TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
       "url": "https://www.twitch.tv/nap_tek/clip/TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
       "embed_url": "https://clips.twitch.tv/embed?clip=TenderElatedGoatTwitchRaid-uJ838EoMyXR9vo4Q",
@@ -481,6 +462,25 @@
       "view_count": 3,
       "created_at": "2026-10-07T18:45:07Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fabd7eda-6f97-4c5e-9913-df7a1724e366/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "vod_offset": null
+    },
+    {
+      "id": "FastSourBeanDBstyle-vwdF7HkZM3quWEK8",
+      "url": "https://www.twitch.tv/nap_tek/clip/FastSourBeanDBstyle-vwdF7HkZM3quWEK8",
+      "embed_url": "https://clips.twitch.tv/embed?clip=FastSourBeanDBstyle-vwdF7HkZM3quWEK8",
+      "broadcaster_id": "90694891",
+      "broadcaster_name": "nap_Tek",
+      "creator_id": "558271319",
+      "creator_name": "armyofrebels",
+      "video_id": "",
+      "game_id": "500188",
+      "game_name": "Hunt: Showdown 1896",
+      "language": "de",
+      "title": "Ein sehr männlicher Schrei und ein tiefes Ende XD #nachladenrettetleben",
+      "view_count": 3,
+      "created_at": "2026-10-09T14:30:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aa060800-c9d3-4aec-bc0d-733a5f4f15bc/landscape/thumb/thumb-0000000000-480x272.jpg",
       "duration": 30,
       "vod_offset": null
     },
